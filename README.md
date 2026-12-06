@@ -1,5 +1,5 @@
 <h3 align="center">
-  <a href="https://pronouns.cc">꒰ 𝒫𝓇𝑜𝓃𝑜𝓊𝓃𝓈 ꒱</a>
+  <a href="https://pronouns.cc/@Crimson_fangs">꒰ 𝒫𝓇𝑜𝓃𝑜𝓊𝓃𝓈 ꒱</a>
 </h3>
 
 
