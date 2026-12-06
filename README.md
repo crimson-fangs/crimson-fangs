@@ -1,6 +1,7 @@
-<div align="center">
+<h3 align="center">
   <a href="https://pronouns.cc">꒰ 𝒫𝓇𝑜𝓃𝑜𝓊𝓃𝓈 ꒱</a>
-</div>
+</h3>
+
 
 
 <p align="center">
