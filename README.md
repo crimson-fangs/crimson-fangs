@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://pronouns.cc/@hollow-feather">꒰ 𝒫𝓇𝑜𝓃𝑜𝓊𝓃𝓈 ꒱</a>
-  <a href="https://crimson-fangs.atabook.org/">꒰ 𝒜𝓉𝒶𝒷𝑜𝑜𝓀 ꒱</a>
+  <a href="https://hollow-feather.atabook.org/">꒰ 𝒜𝓉𝒶𝒷𝑜𝑜𝓀 ꒱</a>
 </p>
 
 
