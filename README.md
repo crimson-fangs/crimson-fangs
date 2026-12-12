@@ -1,10 +1,9 @@
+
 <p align="center">
+  <a href="https://rentry.co/vamps-rentry">꒰ 𝑅𝑒𝓃𝓉𝓇𝓎 ꒱</a>
   <a href="https://pronouns.cc/@hollow-feather">꒰ 𝒫𝓇𝑜𝓃𝑜𝓊𝓃𝓈 ꒱</a>
   <a href="https://hollow-feather.atabook.org/">꒰ 𝒜𝓉𝒶𝒷𝑜𝑜𝓀 ꒱</a>
   <a href="https://open.spotify.com/playlist/0dlqCDPZbPUZ9OklsHYGLy?si=dlZUfEQKSwenaPG6ItNdYg&utm_source=copy-link&pi=Hc13FLXiQSGVv">꒰ 𝒮𝓅𝑜𝓉𝒾𝒻𝓎 ꒱</a>
-</p>
-
-
 
 
 <p align="center">
