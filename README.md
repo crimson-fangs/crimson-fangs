@@ -12,12 +12,13 @@
 </p>
 
 <p align="center">
-  <img src="https://catbox.moe" alt="Owl stamp" height="60" />
-  <img src="https://catbox.moe" alt="Bunny stamp" height="60" />
-  <img src="https://catbox.moe" alt="Skateboarding cat stamp" height="60" />
+  <img src="https://files.catbox.moe/2pr1ht.jpeg" alt="Owl stamp" height="60" />
+  <img src="https://files.catbox.moe/dl5vk2.jpeg" alt="Bunny stamp" height="60" />
+  <img src="https://files.catbox.moe/s7yvst.jpeg" alt="Skateboarding cat stamp" height="60" />
   <img src="https://files.catbox.moe/docoij.jpeg" alt="Vampire text stamp" height="60" />
   <img src="https://files.catbox.moe/xn2c6n.jpeg" alt="Vampire face stamp" height="60" />
 </p>
+
 
 
 
