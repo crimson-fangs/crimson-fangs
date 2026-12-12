@@ -11,6 +11,11 @@
   <img src="https://i.pinimg.com/1200x/1f/44/5b/1f445b4c8f678d933187f57890a9d1b5.jpg" alt="Alt Tag" width="1000" height="600">
 </p>
 
+<p align="center">
+  <img src="https://files.catbox.moe/2pr1ht.jpeg" alt="Owl stamp" height="60" />
+  <img src="https://files.catbox.moe/dl5vk2.jpeg" alt="Bunny stamp" height="60" />
+  <img src="https://files.catbox.moe/s7yvst.jpeg" alt="Skateboarding cat stamp" height="60" />
+</p>
 
 
 ꒰ 𝐼 𝒷𝓁𝑜𝒸𝓀/𝒽𝒾𝒹𝑒 𝒻𝓇𝑒𝑒𝓁𝓎 - 𝒷𝓊𝓉 𝓉𝒽𝒾𝓈 𝒹𝑜𝑒𝓈𝓃’𝓉 𝓂𝑒𝒶𝓃 𝐼 𝒹𝑜𝓃’𝓉 𝓁𝒾𝓀𝑒 𝓅𝑒𝑜𝓅𝓁𝑒 𝓉𝑜 𝒾𝓃𝓉 𝓌𝒾𝓉𝒽 𝓂𝑒 𝓈𝑜 𝓃𝑜𝓉𝒽𝒾𝓃𝑔 𝓅𝑒𝓇𝓈𝑜𝓃𝒶𝓁 𝒶𝒷𝑜𝓊𝓉 𝓉𝒽𝒾𝓈 𝑜𝓀𝒶𝓎? ꒱
