@@ -12,10 +12,13 @@
 </p>
 
 <p align="center">
-  <img src="https://files.catbox.moe/2pr1ht.jpeg" alt="Owl stamp" height="60" />
-  <img src="https://files.catbox.moe/dl5vk2.jpeg" alt="Bunny stamp" height="60" />
-  <img src="https://files.catbox.moe/s7yvst.jpeg" alt="Skateboarding cat stamp" height="60" />
+  <img src="https://catbox.moe" alt="Owl stamp" height="60" />
+  <img src="https://catbox.moe" alt="Bunny stamp" height="60" />
+  <img src="https://catbox.moe" alt="Skateboarding cat stamp" height="60" />
+  <img src="https://files.catbox.moe/docoij.jpeg" alt="Vampire text stamp" height="60" />
+  <img src="https://files.catbox.moe/xn2c6n.jpeg" alt="Vampire face stamp" height="60" />
 </p>
+
 
 
 ꒰ 𝐼 𝒷𝓁𝑜𝒸𝓀/𝒽𝒾𝒹𝑒 𝒻𝓇𝑒𝑒𝓁𝓎 - 𝒷𝓊𝓉 𝓉𝒽𝒾𝓈 𝒹𝑜𝑒𝓈𝓃’𝓉 𝓂𝑒𝒶𝓃 𝐼 𝒹𝑜𝓃’𝓉 𝓁𝒾𝓀𝑒 𝓅𝑒𝑜𝓅𝓁𝑒 𝓉𝑜 𝒾𝓃𝓉 𝓌𝒾𝓉𝒽 𝓂𝑒 𝓈𝑜 𝓃𝑜𝓉𝒽𝒾𝓃𝑔 𝓅𝑒𝓇𝓈𝑜𝓃𝒶𝓁 𝒶𝒷𝑜𝓊𝓉 𝓉𝒽𝒾𝓈 𝑜𝓀𝒶𝓎? ꒱
